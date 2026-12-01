@@ -1,0 +1,33 @@
+# Uiua
+# Compiled assembly output
+*.uasm
+# Native/compiled artifacts from `uiua build` or the Rust toolchain
+/target/
+# Uiua module cache and lock state
+/.uiua-modules/
+# Output files commonly written by scripts via &fwa / &fras / &ims etc.
+*.out
+*.gif
+*.wav
+
+# Advent of Code puzzle inputs (the AoC author asks that these not be redistributed)
+input*.txt
+inputs/
+*.input
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets (e.g. AoC session cookie)
+.env
+.env.*
+session.txt
